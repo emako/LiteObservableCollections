@@ -8,3 +8,7 @@
 
 - Use specific formatting rules
 - Follow naming conventions
+
+## Commit Messages
+
+- Do not end the commit message with a period (`.`).
